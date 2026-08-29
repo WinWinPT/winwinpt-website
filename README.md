@@ -1,2 +1,5 @@
-# winwinpt-website
-Official website of WinWinPT — web development, software, automation and digital solutions.
+# WinWinPT Website
+
+Official website for WinWinPT.
+
+GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
